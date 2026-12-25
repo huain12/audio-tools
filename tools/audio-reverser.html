@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio Reverser Online Free – Reverse MP3 &amp; WAV Audio</title>
+<meta name="description" content="Reverse audio online for free. Flip MP3 or WAV files backwards sample-by-sample and download the reversed track. No upload, works on mobile.">
+<meta name="keywords" content="reverse audio online, audio reverser, play song backwards, reverse mp3 free, backwards audio">
+<link rel="canonical" href="https://huain12.github.io/audio-tools/tools/audio-reverser.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Audio Tools Hub">
+<meta property="og:title" content="Audio Reverser Online Free – Reverse MP3 &amp; WAV Audio">
+<meta property="og:description" content="Reverse audio online for free. Flip MP3 or WAV files backwards sample-by-sample and download the reversed track. No upload, works on mobile.">
+<meta property="og:url" content="https://huain12.github.io/audio-tools/tools/audio-reverser.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Audio Reverser Online Free – Reverse MP3 &amp; WAV Audio">
+<meta name="twitter:description" content="Reverse audio online for free. Flip MP3 or WAV files backwards sample-by-sample and download the reversed track. No upload, works on mobile.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script>(function(){var t=localStorage.getItem('ath-theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Audio Reverser", "url": "https://huain12.github.io/audio-tools/tools/audio-reverser.html", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Reverse audio online for free. Flip MP3 or WAV files backwards sample-by-sample and download the reversed track. No upload, works on mobile."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the reversal exact?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Samples are reversed one-for-one, so reversing the result again restores the original."}}, {"@type": "Question", "name": "Can I reverse just part of a song?", "acceptedAnswer": {"@type": "Answer", "text": "First cut the section with our MP3 Cutter, then reverse that file here."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/audio-tools/"}, {"@type": "ListItem", "position": 2, "name": "Audio Reverser", "item": "https://huain12.github.io/audio-tools/tools/audio-reverser.html"}]}</script>
+<body data-tool="audio-reverser">
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">🎧 Audio<span>Tools</span> Hub</a>
+<nav><a href="../index.html">All Tools</a><a href="../about.html">About</a>
+<button id="themeBtn" type="button" aria-label="Toggle dark mode">🌙 Dark</button></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="../index.html">Home</a> › Audio Reverser</nav>
+<div class="ad-slot" data-ad-slot="1" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="2" aria-label="Advertisement"></div>
+<section class="tool-head"><h1>Audio Reverser</h1><p>Play any audio backwards and download it. Free, private and processed locally in your browser — no upload, no sign-up.</p></section>
+
+<div class="drop" id="drop" role="button" tabindex="0" aria-label="Upload file">
+<div class="big-icon">🎵</div>
+<p><strong>Drag &amp; drop your file here</strong></p><p>or</p>
+<label class="btn primary">Select File<input id="fileInput" type="file" accept="audio/*" hidden></label>
+<p style="color:var(--muted);font-size:.9rem">Max 100 MB. Your file stays on your device.</p></div>
+<section class="editor" id="editor" hidden>
+<p id="fileInfo" style="font-weight:600"></p>
+<canvas id="wave" aria-label="Audio waveform"></canvas>
+<div class="player">
+<button id="playBtn" class="btn primary" type="button">▶ Play</button>
+<span id="timeLabel">0:00.0 / 0:00.0</span>
+<input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+<label>🔊 <input id="vol" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume"></label>
+</div>
+<ul id="fileList"></ul>
+
+<div class="controls">
+<label>Output format<select id="outFormat"><option value="wav">WAV (lossless)</option><option value="mp3">MP3</option></select></label>
+<label>MP3 bitrate<select id="bitrate"><option>128</option><option selected>192</option><option>256</option><option>320</option></select></label>
+</div>
+<div class="actions">
+<button id="processBtn" class="btn primary big" type="button">⏪ Reverse Audio</button>
+
+<button id="resetBtn" class="btn" type="button">↺ Reset / Choose Another File</button>
+</div>
+<div id="result"></div>
+</section>
+<p class="status" id="status" aria-live="polite" style="max-width:820px;margin:10px auto"></p>
+
+<div class="ad-slot" data-ad-slot="3" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="4" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="5" aria-label="Advertisement"></div>
+<section class="content">
+<h2>How to use the Audio Reverser</h2><ol><li>Load an audio file.</li><li>Click Reverse Audio — every sample is flipped in order.</li><li>Preview the backwards result and download.</li></ol>
+<h2>Frequently asked questions</h2><details><summary>Is the reversal exact?</summary><p>Yes. Samples are reversed one-for-one, so reversing the result again restores the original.</p></details><details><summary>Can I reverse just part of a song?</summary><p>First cut the section with our MP3 Cutter, then reverse that file here.</p></details>
+<h2>Related tools</h2><div class="grid">
+<a class="card" href="../tools/mp3-cutter.html" data-name="mp3 cutter mp3 cutter online, cut mp3, trim mp3 online free, mp3 ringtone cutter, cut audio mp3">
+<span class="icon" style="background:#dc2626"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v18H7V3h2zm4 0h2v7h-2V3zm0 11h2v7h-2v-7zM4 3h2v18H4V3zm14 0h2v18h-2V3z"/></svg></span>
+<h3>MP3 Cutter</h3><p>Cut any section of an MP3 and download it.</p></a>
+<a class="card" href="../tools/audio-trimmer.html" data-name="audio trimmer audio trimmer online, trim audio free, cut audio file, remove intro from audio, audio editor trim">
+<span class="icon" style="background:#7c3aed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4V5h2v4h6V5h2v4h4v2h-4v8h-2v-8H9v8H7v-8H3V9z"/></svg></span>
+<h3>Audio Trimmer</h3><p>Trim silence or unwanted parts from any audio.</p></a>
+<a class="card" href="../tools/audio-merger.html" data-name="audio merger audio merger online, join mp3 files, combine audio files, merge wav online free, audio joiner">
+<span class="icon" style="background:#2563eb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4V4zm9 9h7v7h-7v-7zM13 4h7v7h-4V7h-3V4zM4 13h3v3h4v4H4v-7z"/></svg></span>
+<h3>Audio Merger</h3><p>Join multiple audio files into one track.</p></a>
+<a class="card" href="../tools/volume-booster.html" data-name="audio volume booster volume booster online, make audio louder, increase mp3 volume, audio amplifier free, normalize audio">
+<span class="icon" style="background:#ea580c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 5V5L8 10H4zm13.5 2a3.5 3.5 0 0 0-2-3.15v6.3a3.5 3.5 0 0 0 2-3.15zM15.5 4.6v2.1a6 6 0 0 1 0 10.6v2.1a8 8 0 0 0 0-14.8z"/></svg></span>
+<h3>Audio Volume Booster</h3><p>Make quiet audio louder, with clipping protection.</p></a>
+<a class="card" href="../tools/speed-changer.html" data-name="audio speed changer audio speed changer, speed up audio online, slow down mp3, change playback speed, tempo changer">
+<span class="icon" style="background:#0891b2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8h-2a6 6 0 1 1-6-6v2l5-3-5-3v5z"/></svg></span>
+<h3>Audio Speed Changer</h3><p>Speed up or slow down audio playback.</p></a>
+</div></section>
+<div class="ad-slot" data-ad-slot="6" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="7" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="8" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="9" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="10" aria-label="Advertisement"></div>
+</main>
+<script src="../assets/js/audio-core.js"></script>
+<script src="../assets/js/app.js"></script>
+<footer><div class="wrap">
+<nav><a href="../index.html">All Tools</a><a href="../about.html">About</a>
+<a href="../contact.html">Contact</a><a href="../privacy.html">Privacy Policy</a>
+<a href="../terms.html">Terms</a><a href="../disclaimer.html">Disclaimer</a></nav>
+<p>Audio Tools Hub — free online audio editing and conversion. Files are processed locally in your browser and are never uploaded to a server.</p>
+<p>© 2026 Audio Tools Hub. MP3 encoding by lamejs (LGPL). See THIRD-PARTY-LICENSES.md in the repository.</p>
+</div></footer>
+<script>
+document.getElementById('themeBtn').addEventListener('click',function(){
+  var d=document.documentElement.getAttribute('data-theme')==='dark';
+  document.documentElement.setAttribute('data-theme',d?'light':'dark');
+  localStorage.setItem('ath-theme',d?'light':'dark');
+  this.textContent=d?'🌙 Dark':'☀️ Light';
+});
+if(document.documentElement.getAttribute('data-theme')==='dark')document.getElementById('themeBtn').textContent='☀️ Light';
+</script>
+<script src="../assets/ads-config.js" defer></script>
+</body></html>
